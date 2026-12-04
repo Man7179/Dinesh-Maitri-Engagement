@@ -1,4 +1,4 @@
-# Maitri & Dinesh — Royal Engagement Invitation
+# Swetha & Sairam — Royal Engagement Invitation
 
 Premium responsive single-page invitation. On desktop, it is displayed inside a dimensional iPhone-inspired mockup with subtle pointer-driven 3D tilt. On mobile, the invitation fills the screen for a natural phone experience. The screen includes an interactive raised gold seal, opening doors, cinematic light leaks, animated particles, scroll-triggered fade/blur, glossy burgundy-and-gold glass panels, the supplied couple photograph, countdown, venue directions and tap-to-call contacts.
 
